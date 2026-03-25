@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>User Directory Dashboard</h2>
+
+<input type="text" id="search" placeholder="Search by name/email">
+<button onclick="sortUsers('asc')">Sort A-Z</button>
+<button onclick="sortUsers('desc')">Sort Z-A</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Company</th>
+    </tr>
+  </thead>
+  <tbody id="userTable"></tbody>
+</table>
+
+<hr>
+
+<div id="userDetail"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
